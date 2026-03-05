@@ -1,0 +1,7 @@
+What Is An Engineer?
+An engineer isn't someone with a degree or a job title. An engineer is someone who:
+Understands how things work at a fundamental level
+Builds solutions to real problems
+Tests and debugs when things break
+Learns continuously because technology changes
+Creates something new instead of just using what exists
